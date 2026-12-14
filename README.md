@@ -4,7 +4,7 @@ I'm a Computer Science student (AI & Data Science) at E-JUST, class of 2028, lea
 
 ## Right now
 
-- **Learning** data engineering at Route Academy in progress
+- **Learning** data engineering at Route Academy (in progress)
 - **Building** an AI-powered sports performance analysis platform
 - **Graduating with** a school management system with AI features
 
