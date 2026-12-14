@@ -1,20 +1,12 @@
 <p align="center"><img src="banner.svg" alt="Omar Hatem, learning data engineering and AI" width="100%"></p>
 
-I played competitive handball for years. It taught me to train every day and to make the next pass count. Now I'm bringing that to data.
+I'm a Computer Science student (AI & Data Science) at E-JUST, class of 2028, working toward a career in data engineering. Years of competitive handball taught me to train every day and make the next pass count.
 
-```sql
-SELECT focus, detail
-FROM   omar
-WHERE  year = 2026;
-```
+## Right now
 
-| focus | detail |
-|---|---|
-| 🎓 Studying | Computer Science (AI & Data Science) at E-JUST, class of 2028 |
-| 🛠️ Learning | Data engineering at Route Academy: SQL and database design first |
-| 🤾 Building | The database for a sports video analysis platform (private team project) |
-| 🏫 Graduating with | A school management system with AI features |
-
+- **Learning** data engineering at Route Academy, starting with SQL and database design
+- **Building** the database for a sports video analysis platform (private team project)
+- **Graduating with** a school management system with AI features
 ## Toolbox
 
 | Area | What I work with |
