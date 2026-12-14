@@ -1,12 +1,13 @@
-<p align="center"><img src="banner.svg" alt="Omar Hatem, learning data engineering and AI" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Omar Hatem, learning data engineering, science and analysis" width="100%"></p>
 
-I'm a Computer Science student (AI & Data Science) at E-JUST, class of 2028, working toward a career in data engineering. Years of competitive handball taught me to train every day and make the next pass count.
+I'm a Computer Science student (AI & Data Science) at E-JUST, class of 2028, learning to work with data: engineering, science and analysis. Years of competitive handball taught me to train every day and make the next pass count.
 
 ## Right now
 
-- **Learning** data engineering at Route Academy, starting with SQL and database design
+- **Learning** SQL, database design and data engineering at Route Academy
 - **Building** the database for a sports video analysis platform (private team project)
 - **Graduating with** a school management system with AI features
+
 ## Toolbox
 
 | Area | What I work with |
